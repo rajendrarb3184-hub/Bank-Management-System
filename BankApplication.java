@@ -41,5 +41,16 @@ public class BankApplication {
             System.out.println("Minimum Balance is Not Maintained");
         }
 
+        System.out.println("Enter Diposite Amount : ");
+        double dipositAmount = scan.nextDouble();
+        System.out.println("Enter Withdraw Amount : ");
+        double withdrawAmount = scan.nextDouble();
+        boolean diposit = bank.diposit(dipositAmount);
+        System.out.println("Is Deposite Success : " + diposit);
+        boolean withdraw = bank.withdraw(withdrawAmount);
+        System.out.println("Is Withdraw Success : " + withdraw);
+        double bal = bank.checkBalance();
+        System.out.println("Current Balance : " + bal);
+
     }
 }

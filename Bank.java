@@ -50,4 +50,26 @@ class Bank {
         return res;
     }
 
+    boolean diposit(double amount) {
+        if (amount > 0) {
+            balance = balance + amount;
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    boolean withdraw(double amount) {
+        if (amount > 0 && amount <= balance) {
+            balance = balance - amount;
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    double checkBalance() {
+        return balance;
+    }
+
 }
