@@ -72,4 +72,13 @@ class Bank {
         return balance;
     }
 
+    void displayCompleteDetails() {
+        System.out.println("Bank Name: " + bankName
+                + "\nUser Name: " + userName
+                + "\nUser ID; " + userId
+                + "\nAcount Number " + accountNumber
+                + "\nAccount Type: " + accountType
+                + "\nOpening Balance: " + balance);
+    }
+
 }

@@ -45,7 +45,7 @@ public class BankApplication {
         double dipositAmount = scan.nextDouble();
         System.out.println("Enter Withdraw Amount : ");
         double withdrawAmount = scan.nextDouble();
-        
+
         boolean diposit = bank.diposit(dipositAmount);
         System.out.println("Is Deposite Success : " + diposit);
         boolean withdraw = bank.withdraw(withdrawAmount);
